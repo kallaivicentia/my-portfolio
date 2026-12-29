@@ -1,0 +1,119 @@
+body {
+  font-family: "Trebuchet MS", sans-serif;
+  background: linear-gradient(160deg, #fbcfe8, #bfdbfe);
+  color: #312e50;
+  text-align: center;
+  min-height: 100vh;
+}
+
+h1, h2 {
+  color: #7c3aed;
+}
+.hero {
+  width: 280px;
+  height: 280px;
+  margin: 30px auto;
+  padding: 30px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: radial-gradient(circle at 30% 30%, #f9a8d4, #7c3aed);
+}
+
+.hero h1, .hero p {
+  color: white;
+}
+
+.bubble {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 60px;
+  box-shadow: 0 8px 25px #7c3aed44;
+}
+span {
+  display: inline-block;
+  margin: 6px;
+  padding: 10px 18px;
+  border-radius: 50px;
+  background: #f3e8ff;
+  color: #7c3aed;
+  transition: transform .3s;
+}
+
+span:hover {
+  transform: scale(1.15);
+}
+a {
+  display: inline-block;
+  margin: 8px;
+  padding: 12px 28px;
+  border-radius: 50px;
+  background: #7c3aed;
+  color: white;
+  text-decoration: none;
+}
+
+i {
+  position: fixed;
+  bottom: -100px;
+  border-radius: 50%;
+  background: #ffffff99;
+  border: 1px solid #c084fc;
+  pointer-events: none;
+  animation: rise 10s linear infinite;
+}
+
+@keyframes rise {
+  to { transform: translateY(-120vh); }
+}
+
+.photo {
+  display: block;
+  width: 180px;
+  height: 180px;
+  margin: 20px auto 0;
+  border-radius: 50%;
+  border: 5px solid white;
+  object-fit: cover;
+  object-position: top;
+  box-shadow: 0 8px 25px #7c3aed55;
+}
+
+.hero {
+  margin-top: -10px;
+}
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.top .photo, .top .hero {
+  margin: 20px 0;
+}
+
+.top .photo {
+  width: 220px;
+  height: 220px;
+}
+.top img {
+  width: 260px;
+  height: 260px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  border: 5px solid white;
+  object-fit: cover;
+  object-position: top;
+  box-shadow: 0 8px 25px #7c3aed55;
+  transition: transform .3s;
+  transform: scale(1);
+}
+.top img:hover {
+  transform: scale(1.3);
+}
